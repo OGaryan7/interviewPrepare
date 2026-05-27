@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* ========================================
+   RESET & BASE
+   ======================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f2f0eb;
+  --surface: #ffffff;
+  --surface-2: #edebe4;
+  --border: #dcd7c9;
+  --text: #1e3932;
+  --text-muted: #4a5d55;
+  --primary: #006241;
+  --primary-glow: rgba(0, 98, 65, 0.2);
+  --success: #00a862;
+  --danger: #cf2a27;
+  --warning: #d4a373;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --font: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
